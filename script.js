@@ -333,7 +333,7 @@ document.addEventListener("click", (e) => {
   }, 250);
 });
 
-// Re-run filtering aoutomatically whenever any filter control changes
+// Re-run filtering automatically whenever any filter control changes
 document
   .querySelector(".filter-box")
   .addEventListener("change", filterDesserts);
