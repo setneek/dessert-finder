@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dessert Finder: a vanilla JavaScript app that recommends desserts based on ingredients, time and equipment."
+    />
+    <title>Dessert Time! | Dessert Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Dessert Time! What's in Your Pantry?</h1>
+      <p>
+        Tell me what you've got at home and how much time you have. I'll find
+        you something delicious.
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="filter-box">
+        <h2>1. Select Available Ingredients:</h2>
+        <div class="ingredients-grid">
+          <label class="chip"
+            ><input type="checkbox" value="Flour" checked /> Flour</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Sugar" checked /> Sugar</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Eggs" checked /> Eggs</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Milk" checked /> Milk</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Butter" checked /> Butter /
+            Oil</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Chocolate" /> Chocolate /
+            Cocoa</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Cream" /> Cream</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Cream Cheese" /> Cream Cheese</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Biscuits" /> Biscuits</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Apples" /> Apples</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Coconut" /> Coconut Flakes</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Gelatin" /> Gelatin</label
+          >
+          <label class="chip"
+            ><input type="checkbox" value="Mascarpone" /> Mascarpone</label
+          >
+        </div>
+
+        <div class="controls-row">
+          <div class="control-group">
+            <label for="time-select"
+              ><strong>2. Max Active Prep Time:</strong></label
+            >
+            <select id="time-select">
+              <option value="all">Any time</option>
+              <option value="15">Quick (up to 15 mins)</option>
+              <option value="30">Medium (up to 30 mins)</option>
+              <option value="60">Full (up to 60 mins)</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="chip oven-chip">
+              <input type="checkbox" id="no-oven-only" /> No-oven
+            </label>
+          </div>
+          <div class="control-group">
+            <label for="sort-select"><strong>3. Sort by:</strong></label>
+            <select id="sort-select">
+              <option value="default">Default</option>
+              <option value="time">Fastest first</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="button" class="btn-primary" onclick="filterDesserts()">
+          Show Recommended Desserts
+        </button>
+      </section>
+
+      <section class="results-section">
+        <div class="results-header">
+          <h2>Recommended Desserts</h2>
+          <span id="result-count" aria-live="polite">loading desserts...</span>
+        </div>
+
+        <div id="desserts-grid" class="desserts-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Dessert Finder Portfolio Project | 2026</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
